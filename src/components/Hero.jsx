@@ -96,9 +96,9 @@ const Hero = () => {
             </div>
 
             {/* Features Integration - Positioned Above the Wave */}
-            <div style={{
+            <div className="hero-features" style={{
                 position: 'absolute',
-                bottom: '80px', // Just above the wave area
+                bottom: '80px', // Default (Desktop)
                 left: 0,
                 width: '100%',
                 display: 'flex',
